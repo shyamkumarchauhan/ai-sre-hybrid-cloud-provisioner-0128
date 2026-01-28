@@ -1,0 +1,35 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Hybrid Cloud Provisioner</title>
+<link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+<header>
+  <h1>AI-SRE Hybrid Cloud Provisioner</h1>
+</header>
+<main>
+  <form id="provision-form">
+    <label for="cloud">Select Cloud Provider:</label>
+    <select id="cloud" name="cloud">
+      <option value="aws">AWS</option>
+      <option value="vsphere">vSphere</option>
+    </select>
+
+    <label for="region">Region / vSphere Server:</label>
+    <input type="text" id="region" name="region" placeholder="us-east-1 or vSphere Server IP"/>
+
+    <label for="count">Number of Instances:</label>
+    <input type="number" id="count" name="count" min="1" max="10" value="1"/>
+
+    <button type="submit">Provision</button>
+  </form>
+
+  <div id="output"></div>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
+
